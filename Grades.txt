@@ -1,0 +1,4 @@
+Enter the name of the input file: input
+Enter output file name: output
+Grade processing is completed.
+You can retrieve the output file at: output.txt
